@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Assistant — Workshop</title>
+  <link rel="stylesheet" href="/frontend/style.css">
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+
+  <main class="app-shell">
+    <section class="hero">
+      <span class="eyebrow">BUILD YOUR OWN AI ASSISTANT</span>
+      <h1>Trợ lý AI thông minh</h1>
+      <p>
+        Tool Calling · Memory · RAG · SSE Streaming · Embeddable Widget
+      </p>
+    </section>
+
+    <section class="chat-card">
+      <header class="chat-header">
+        <div>
+          <strong>✨ AI Assistant</strong>
+          <span id="status">● Ready</span>
+        </div>
+        <button id="clearBtn" class="ghost">Xóa hội thoại</button>
+      </header>
+
+      <div id="messages" class="messages">
+        <div class="message assistant">
+          Xin chào! Hãy thử hỏi tôi về tài liệu công ty, yêu cầu tính toán
+          hoặc thời tiết.
+        </div>
+      </div>
+
+      <div id="badges" class="badges"></div>
+
+      <form id="chatForm" class="composer">
+        <textarea id="input" rows="1"
+          placeholder="Nhập câu hỏi..."></textarea>
+        <button type="submit">Gửi ↗</button>
+      </form>
+    </section>
+
+    <section class="demo-grid">
+      <button data-prompt="Nhân viên được nghỉ phép bao nhiêu ngày?">📚 Hỏi PDF</button>
+      <button data-prompt="Tính 125 * 24 / 100">🧮 Gọi Calculator</button>
+      <button data-prompt="Thời tiết Hà Nội hiện tại thế nào?">🌤 Gọi Weather</button>
+    </section>
+  </main>
+
+  <script src="/frontend/app.js"></script>
+</body>
+</html>
